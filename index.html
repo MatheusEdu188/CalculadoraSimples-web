@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="PT-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Calculadora</title>
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="icon" href="./assets/img/calculadora.png">
+
+
+</head>
+<body>
+    <nav id="nav-menu-principal">
+        <header class="header-nav">
+            <img class="img-logo-nav" src="./assets/img/calculadora.png" alt="logo calculadora">
+            <Span>Calculadora</Span>
+            <span id="text-header">Online</span>
+        </header>
+        <ul>
+            <li class="li-item"><a href="#">Calculadoras</a></li>
+            <li class="li-item"><a href="#">Indices</a></li>
+            <li class="li-item"><a href="#">Loterias</a></li>
+            <li class="li-item"><a href="#">Exercicios</a></li>
+            <li class="li-item"><a href="#">Contato</a></li>
+        </ul>
+    </nav>
+    <main>
+        <article class="container-calculadora">
+            
+           
+            <h1>Calculadora Online</h1>
+            <span id="span-desc-titulo">Calculadora online fácil de usar para cálculos básicos.</span>
+        
+            <article class="body-calculadora">
+                <nav class="nav-calculadora">
+                    <ul class="ul-nav-calculadora">
+                        <li><a class="a-nav-calc" href="#">Modo</a></li>
+                        <li><a class="a-nav-calc" href="#">Arredondamento</a></li>
+                        <li><a class="a-nav-calc" href="#">Constantes</a></li>
+                        <li><a class="a-nav-calc" href="#">Programação</a></li>
+                        <li><a class="a-nav-calc" href="#">Opções</a></li>
+                        <li><a class="a-nav-calc" href="#">Índices</a></li>
+        
+                        
+                    </ul>
+                </nav>
+                <section class="secao-opc-calc">
+                    <ul class="ul-opc">
+                        <li class="li-ul-opc">∑</li>
+                        <li class="li-ul-opc">C</li>
+                        <li class="li-ul-opc">MC</li>
+                        <li class="li-ul-opc">MS</li>
+                        <li class="li-ul-opc">M+</li>
+                        <li class="li-ul-opc">M-</li>
+                        <li class="li-ul-opc">HC</li>
+                        <li class="li-ul-opc">Rad</li>
+                        <li id="apagar-display" class="li-ul-opc">Apagar</li>
+                    </ul>
+                </section>
+                <section class="container-input">
+                    <input type="text" name="calculo" id="calculo" value="0" readonly>
+                </section>
+        
+                <section class="teclado">
+                    <section id="numeros">
+                        <button class="btn-numero" data-value="1">1</button>
+                        <button class="btn-numero" data-value="2">2</button>
+                        <button class="btn-numero" data-value="3">3</button>
+                        <button class="btn-numero" data-value="4">4</button>
+                        <button class="btn-numero" data-value="5">5</button>
+                        <button class="btn-numero" data-value="6">6</button>
+                        <button class="btn-numero" data-value="7">7</button>
+                        <button class="btn-numero" data-value="8">8</button>
+                        <button class="btn-numero" data-value="9">9</button>
+                        <button class="btn-numero" data-value="0">0</button>
+                        <button class="btn-numero" data-value=".">,</button>
+                    </section>
+                    <section id="operadores"> 
+                        <button class="btn-op" data-value="+" id="op-mais">+</button>
+                        <button class="btn-op" data-value="-" id="op-menos">-</button>
+                        <button class="btn-op" data-value="/" id="op-divisao">/</button>
+                        <button class="btn-op" data-value="*" id="op-multiplicacao">*</button>
+                        <button class="btn-op" data-value="^" id="op-potencia">^</button>
+                        <button class="btn-op" data-value="=" id="op-igual">=</button>
+                    </section>
+                </section>
+        
+                </article>
+            </article>
+        </main>
+    <footer>
+        <section class="info-footer">
+            <span>Contato</span>
+            <span>Politica de Privacidade</span>
+        </section>
+        <span class="copyright">© Copyright 2026 - Calculadora Online </span>
+    </footer>
+
+    <script src="./js/script.js"></script>
+    
+</body>
+</html>

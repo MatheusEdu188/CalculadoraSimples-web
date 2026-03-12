@@ -1,0 +1,266 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", sans-serif;
+}
+
+
+
+a{
+    text-decoration: none;
+    color: white;
+    font-weight: 400;
+}
+
+li{
+    list-style-type: none;
+}
+
+h1{
+    font-weight: 400;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgb(208, 208, 208);
+    margin-bottom: 20px;
+    width: 750px;
+}
+
+#span-desc-titulo{
+    margin-bottom: 20px;
+}
+
+.img-logo-nav{
+    width: 30px;
+}
+
+.header-nav{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 20px 37px;
+    font-size: 20px;
+    background-color: rgb(44, 96, 148);
+    color: white;
+    font-weight: bold;
+}
+
+#text-header{
+    color: rgb(2, 203, 221);
+}
+
+
+#nav-menu-principal{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-direction: column;
+    width: 278px;
+    max-width: 400px;
+    height: 100%;
+    background-color: rgb(14, 63, 113);
+    position: fixed;
+    gap: 10px;
+    border-left: 1px solid rgb(168, 168, 168);
+}
+
+
+.li-item{
+    padding: 20px 80px 20px 80px;
+    font-size: 20px;
+}
+
+.li-item:hover{
+    background-color: rgb(118, 165, 231);
+    
+
+
+}
+
+
+/*Main*/
+
+main{
+    background-color: rgb(236, 236, 236);
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-direction: column;
+}
+
+
+
+.container-calculadora{
+    display: flex;
+    align-items: start;
+    justify-content: flex-end;
+    flex-direction: column;
+    background-color: white;
+    width: 70%;
+    margin-left: 300px;
+    padding: 30px;
+    
+    
+}
+
+
+.body-calculadora{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: rgb(255, 248, 248);
+    padding: 10px;
+    gap: 10px;
+    width: 95%;
+    max-width: 90%px;
+    border: 1px solid rgb(200, 200, 200);
+}
+
+
+
+.nav-calculadora{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 0px;
+    
+   
+}
+
+.li-ul-opc{
+    cursor: pointer;
+}
+
+
+.ul-nav-calculadora{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    background-color: rgb(255, 248, 248);
+    border-radius: 5px;
+    border: 1px solid rgb(200, 200, 200);
+    padding: 10px 30px;
+    
+    
+}
+
+
+.a-nav-calc{
+    color: rgb(110, 110, 110);
+    padding: 10px 20px;
+    
+    
+
+}
+
+
+.secao-opc-calc{
+    display: flex;
+    border-radius: 5px;
+    background-color: white;
+    border: 1px solid rgb(200, 200, 200);
+}
+
+.ul-opc{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    
+}
+
+
+.li-ul-opc{
+    padding: 10px 30px;
+    color: rgb(110, 110, 110);
+    
+    
+}
+
+
+#calculo{
+    width: 750px;
+    height: 100px;
+    border-radius: 10px;
+    border: 1px solid rgb(198, 198, 198);
+    font-size: large;
+}
+
+.teclado{
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    width: 750px;
+    
+    
+}
+
+#numeros{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    width: 300px;
+    border-radius: 10px;
+    gap: 5px;
+    
+}
+
+
+.btn-numero{
+    padding: 20px 40px;
+    background-color: rgb(170, 219, 237);
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.btn-numero:hover{
+    background-color:  rgb(14, 107, 206);
+
+}
+
+
+#operadores{
+    display: flex;
+    gap: 5px;
+    align-items: flex-start;
+    justify-content: flex-start;
+    width: 200px;
+    flex-wrap: wrap;
+}
+
+
+
+
+.btn-op{
+    padding: 20px 40px;
+    background-color:  rgb(210, 243, 255);
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+
+.btn-op:hover{
+    background-color:  rgb(14, 107, 206);
+}
+
+
+
+
+
+
+/*footer*/
+
+
+footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 50px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: 10px;
+    color: rgb(112, 112, 112);
+}
